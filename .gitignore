@@ -1,0 +1,26 @@
+# Dataset
+data/*.csv
+data/*.zip
+
+# Saved models
+*.joblib
+*.pkl
+
+# Python and Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Environment and IDE
+.env
+.vscode/
+.idea/
+
+# System files
+Thumbs.db
+.DS_Store
